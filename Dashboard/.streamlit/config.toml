@@ -1,0 +1,12 @@
+[theme]
+base = "light"
+primaryColor = "#E23744"
+backgroundColor = "#FFF7ED"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#1F2937"
+chartCategoricalColors = ["#E23744", "#F97316", "#16A34A", "#FB923C", "#15803D"]
+font = "sans serif"
+
+[server]
+headless = true
+port = 8502
